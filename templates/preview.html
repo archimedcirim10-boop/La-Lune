@@ -1,0 +1,7 @@
+{% extends "shell.html" %}{% block content %}
+{% include "ui/header.html" with description="Testez les contrôles et consultez les différents états avec des données fictives." %}
+<div class="grid gap-4">
+{% include "ui/card.html" with heading="Champs et actions" partial="fields.html" %}
+{% include "ui/card.html" with heading="Paiements fictifs" partial="table_demo.html" %}
+<section class="card"><h2>État vide</h2>{% include "ui/empty.html" with heading="Aucun résultat" body="Modifiez votre recherche pour afficher d’autres résultats." %}</section>
+</div>{% endblock %}

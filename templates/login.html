@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block body %}<main class="login"><div class="brand"><span class="mark">É</span> Gestion scolaire</div><section class="card">
+{% include "ui/header.html" with title="Se connecter" description="Accédez à votre espace scolaire." %}
+<form method="post">{% csrf_token %}{% if form.errors %}<p role="alert">Connexion impossible. Vérifiez votre identifiant et votre mot de passe, puis réessayez.</p>{% endif %}
+{% include "ui/input.html" with id="username" label="Identifiant" autocomplete="username" required=True value=form.username.value %}
+{% include "ui/input.html" with id="password" label="Mot de passe" type="password" autocomplete="current-password" required=True %}
+<input type="hidden" name="next" value="{{ next }}">{% include "ui/button.html" with label="Se connecter" type="submit" %}</form></section></main>{% endblock %}

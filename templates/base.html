@@ -1,0 +1,5 @@
+{% load static %}<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title|default:"Connexion" }} · Gestion scolaire</title>
+<link rel="stylesheet" href="{% static 'app.css' %}"><script defer src="{% static 'htmx.min.js' %}"></script><script defer src="{% static 'shell.js' %}"></script></head>
+<body>{% block body %}{% endblock %}</body></html>

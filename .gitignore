@@ -1,0 +1,7 @@
+.tools/
+.venv/
+__pycache__/
+*.sqlite3
+.pytest_cache/
+*.tmp
+static/htmx.min.js

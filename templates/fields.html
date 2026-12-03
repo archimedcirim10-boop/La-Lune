@@ -1,0 +1,4 @@
+<div class="fields">{% include "ui/input.html" with id="reference" label="Référence" %}{% include "ui/select.html" with id="section" label="Section" %}</div>
+<div class="actions">{% include "ui/button.html" with label="Ouvrir la fenêtre" target="example" %}<button class="secondary" data-toast="notice">Tester la notification</button></div>
+{% include "ui/modal.html" with id="example" heading="Fenêtre de démonstration" body="Fermez cette fenêtre pour revenir à l’aperçu." %}
+{% include "ui/toast.html" with id="notice" %}

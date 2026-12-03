@@ -1,0 +1,5 @@
+{% extends "shell.html" %}{% block content %}
+{% include "ui/header.html" with description="Retrouvez les outils de votre espace scolaire." %}
+{% url 'preview' as preview_url %}
+{% include "ui/card.html" with heading="Aperçu des composants" body="Parcourez les formulaires, les tableaux et les états utilisés dans l’application." action="Ouvrir l’aperçu" href=preview_url %}
+{% endblock %}

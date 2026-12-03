@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<a class="skip" href="#main">Aller au contenu</a>
+<aside>{% include "nav.html" %}</aside>
+<dialog id="drawer" aria-label="Menu principal"><button data-close>Fermer</button>{% include "nav.html" %}</dialog>
+<div class="workspace"><header><button class="mobile" data-open="drawer" aria-haspopup="dialog">Menu</button><span>Espace scolaire</span>
+<details><summary>{{ user.get_username }}</summary><form method="post" action="{% url 'logout' %}">{% csrf_token %}{% include "ui/button.html" with label="Se déconnecter" type="submit" %}</form></details></header>
+<main id="main" tabindex="-1">{% block content %}{% endblock %}</main></div>{% endblock %}

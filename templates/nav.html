@@ -1,0 +1,5 @@
+<div class="brand"><span class="mark" aria-hidden="true">É</span> Gestion scolaire</div>
+<label>École et section<select disabled><option>Sélection à venir</option></select></label>
+<nav hx-boost="true" aria-label="Navigation principale">
+<a href="{% url 'home' %}" {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}>Accueil</a>
+<a href="{% url 'preview' %}" {% if request.resolver_match.url_name == 'preview' %}aria-current="page"{% endif %}>Aperçu des composants</a></nav>
